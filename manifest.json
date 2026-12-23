@@ -88,5 +88,27 @@
     }
   },
   "modules": {},
-  "themes": {}
+  "themes": {},
+  "libraries": {
+    "moduletools": {
+      "1.12.0": {
+        "source": {
+          "package": "xoops/moduletools",
+          "version": "1.12.0",
+          "tag": "v1.12.0",
+          "commit": "b675b7e"
+        },
+        "updated": "2026-12-23",
+        "pinned_tag": "libraries-2026-12-23",
+        "pinned_download": "https://github.com/XoopsLanguages/bosnian/releases/download/libraries-2026-12-23/bosnian-moduletools-1.12.0.zip"
+      }
+    },
+    "xmf": {
+      "1.6.0": {
+        "updated": "2026-12-23",
+        "pinned_tag": "libraries-2026-12-23",
+        "pinned_download": "https://github.com/XoopsLanguages/bosnian/releases/download/libraries-2026-12-23/bosnian-xmf-1.6.0.zip"
+      }
+    }
+  }
 }
