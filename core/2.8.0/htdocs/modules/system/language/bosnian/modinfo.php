@@ -82,4 +82,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Omogućite ugrađeni sistem upravljanja 
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Omogući administraciju jezika');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Upravljajte registrom lokala, jezičkim paketima, provjerama ispravnosti i prepisivanjima prijevoda web stranice.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'Počni na jeziku preglednika');
 define('_MI_SYSTEM_BNAME14', 'Prebacivač jezika');
