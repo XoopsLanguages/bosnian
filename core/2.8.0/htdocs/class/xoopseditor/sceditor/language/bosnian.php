@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Širina:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Visina:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Wiki link');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Wiki stranica:');
+
+// ---- scaffolded for [bosnian] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'MP3 audio');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'MP3 URL (https://.../datoteka.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'Slika nije mogla biti učitana:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'Slika je veća nego što ova kategorija slika dozvoljava.');

@@ -160,3 +160,6 @@ define('_AM_SYSTEM_MODULES_TIPS', '<ul>
 define('_AM_SYSTEM_MODULES_ORDER0', '(0 = sakrij)');
 define('_AM_SYSTEM_MODULES_ERRORSC', 'Greška(e):');
 define('_AM_SYSTEM_MODULES_LISTUPBLKS', 'Sljedeći blokovi će biti ažurirani.<br>Odaberite blokove čiji se sadržaj (šablon i opcije) može prepisati.<br>');
+
+// ---- scaffolded for [bosnian] from english/htdocs/modules/system/language/english/admin/modulesadmin.php ----
+define('_AM_SYSTEM_MODULES_CONFIG_DATA_INVALID', ' GREŠKA: Preskočen neispravan unos konfiguracije %s. ');

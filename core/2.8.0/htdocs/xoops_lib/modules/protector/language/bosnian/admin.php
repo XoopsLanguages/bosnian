@@ -11,7 +11,7 @@ define('_AM_TH_AGENT', 'AGENT');
 define('_AM_TH_TYPE', 'Tip');
 define('_AM_TH_DESCRIPTION', 'Opis');
 define('_AM_TH_BADIPS','Loši IP-ovi<br><br><span style="font-weight:normal;">Upišite svaki IP red<br>prazan znači da su svi IP-ovi dozvoljeni</span>');
-define('_AM_TH_GROUP1IPS','Dozvoljene IP adrese za Grupu=1<br><br><span style="font-weight:normal;">Upišite svaki IP red.<br>192.168. znači 192.168.*<br>prazno znači da su svi IP-ovi dozvoljeni</span>');
+define('_AM_TH_GROUP1IPS','Dozvoljene IP adrese za Grupu=1<br><br><span style="font-weight:normal;">Unesite jednu adresu ili prefiks po retku. Prefiksi završavaju tačkom ili dvotočkom (192.168. ili 2001:db8:).<br>Uključite svoj trenutni IP ili ostavite prazno da biste dozvolili sve IP adrese.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Kompaktni dnevnik');
 define('_AM_BUTTON_COMPACTLOG', 'Kompaktiraj!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Duplicirani (IP,Vrsta) zapisi će biti uklonjeni');
@@ -66,3 +66,6 @@ define('_AM_ADMINSTATS_LAST_MONTH', 'Prošli mjesec');
 define('_AM_ADMINSTATS_LAST_WEEK', 'Prošla sedmica');
 define('_AM_ADMINSTATS_LAST_DAY', 'Prošli dan');
 define('_AM_ADMINSTATS_LAST_HOUR', 'Prošli sat');
+
+// ---- scaffolded for [bosnian] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Nijedna lista nije sačuvana. Unesite ispravne adrese ili prefikse za Grupu 1 koji uključuju vaš trenutni IP, ili ostavite polje prazno da biste dozvolili sve IP adrese.');

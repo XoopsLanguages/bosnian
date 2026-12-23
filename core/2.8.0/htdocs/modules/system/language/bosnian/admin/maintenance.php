@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Provjeri tabelu(e)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Analiziraj tabelu(e)');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'zapis(a)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Optimizuj tabelu(e)');
+
+// ---- scaffolded for [bosnian] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Direktorij za dump nije mogao biti kreiran ili zaštićen, pa dump nije napisan.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Dump je napisan, ali se njegove dozvole nisu mogle ograničiti na vlasnika (0600). Provjerite datoteku prije nego je ostavite na serveru.');

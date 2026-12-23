@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [bosnian] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Prikaži lozinku');
+define('_HIDE_PASSWORD', 'Sakrij lozinku');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Nalog nije sačuvan: njegov trenutni nivo nije mogao biti pročitan. Pokušajte ponovo.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Nalog nije aktiviran: zapamćeni uređaji nisu mogli biti zaboravljeni. Pokušajte ponovo.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Nalog nije sačuvan: njegov nivo je u međuvremenu promijenio neko drugi. Ponovo učitajte nalog i pokušajte opet.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Nalog nije mogao biti sačuvan.');

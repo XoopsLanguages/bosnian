@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Onemogući komentare');
 define('_CM_USER', 'Ime');
 define('_CM_EMAIL', 'E-pošta');
 define('_CM_URL', 'Web stranica');
+
+// ---- scaffolded for [bosnian] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Komentar nije mogao biti sačuvan.');

@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Blok 'Sadržaj čekanja' je zas
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Visina bloka (redovi)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Jezik');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Prikaz jezika');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Mreža zastava');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Zastave i izvorni nazivi');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Samo izvorni nazivi');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Padajući meni');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Kolone (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Širina zastave u pikselima (16–48)');

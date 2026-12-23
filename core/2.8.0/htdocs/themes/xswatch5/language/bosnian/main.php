@@ -116,3 +116,7 @@ define('THEME_OL_MEMBERS', 'Članovi');
 define('THEME_OL_MEMBER', 'Član');
 define('THEME_OL_GUESTS', 'Gosti');
 define('THEME_OL_GUEST', 'Gost');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_MENUS', 'Meniji');
+define('THEME_TOOLBAR_LANGUAGES', 'Jezici');

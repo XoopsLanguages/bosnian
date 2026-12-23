@@ -79,7 +79,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'Privatna poruka');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'Omogući sistem menija');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Omogućite ugrađeni sistem upravljanja menijima za navigaciju po lokaciji');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Omogući administraciju jezika');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Upravljajte registrom lokala, jezičkim paketima, provjerama ispravnosti i prepisivanjima prijevoda web stranice.');
 define('_MI_SYSTEM_BNAME14', 'Prebacivač jezika');

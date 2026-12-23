@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Linkovi');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Stavke');
+
+// ---- scaffolded for [bosnian] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Nijedno objavljeno sigurnosno upozorenje ne odnosi se na instaliranu verziju (provjereno pomoću Packagista).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Provjera sigurnosnih upozorenja nije dostupna.');

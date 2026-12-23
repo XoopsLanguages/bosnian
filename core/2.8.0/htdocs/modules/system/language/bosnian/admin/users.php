@@ -145,3 +145,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', 'Pronađeno %s korisnika');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'Ne postoji takav korisnik');
+
+// ---- scaffolded for [bosnian] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'E-mail adresa nije ispravna');

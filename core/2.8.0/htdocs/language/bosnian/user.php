@@ -136,3 +136,21 @@ define('_US_DESCRIPTIONMAX', 'Maksimalna dužina: %s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Jeste li sigurni da se želite odjaviti?');
+
+// ---- scaffolded for [bosnian] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'Lozinka sadrži znak koji se ne može koristiti.');
+define('_US_PWDTOOLONG', 'Lozinka premašuje maksimalnu dužinu.');
+define('_US_FORGETDEVICES', 'Zaboravi zapamćene uređaje');
+define('_US_FORGETDEVICES_CONFIRM', 'Spriječiti da se svi uređaji koji pamte ovaj nalog automatski prijavljuju? Svaki će pri sljedećem putu tražiti vašu lozinku. Sesije koje su već otvorene na drugim uređajima ostaju otvorene dok ne istekne; promijenite lozinku da biste i njih okončali.');
+define('_US_FORGETDEVICES_DONE', 'Vaši zapamćeni uređaji su zaboravljeni. Svaki će pri sljedećem putu tražiti vašu lozinku.');
+define('_US_FORGETDEVICES_FAILED', 'Vaši zapamćeni uređaji nisu mogli biti zaboravljeni. Pokušajte ponovo kasnije.');
+define('_US_REMEMBER_NOT_CLEARED', 'Zapamćena prijava na ovom uređaju nije mogla biti obrisana na serveru. Vlasnik je može prekinuti opcijom „Zaboravi zapamćene uređaje“ u postavkama svog naloga.');
+define('_US_LOGOUT_UNCONFIRMED', 'Ovaj uređaj je odjavljen, ali stranica nije mogla potvrditi da je zapamćena prijava poništena. Ako sumnjate da je kolačić kopiran, koristite „Zaboravi zapamćene uređaje“ ili promijenite lozinku.');
+define('_US_REMEMBER_NOT_SAVED', 'Prijavljeni ste, ali ovaj uređaj nije mogao biti zapamćen. Pri sljedećem put bit ćete upitani za lozinku.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Webmasteri');
+define('_US_GROUP_USERS', 'Registrirani korisnici');
+define('_US_GROUP_ANONYMOUS', 'Anonimni korisnici');
+define('_US_LANGUAGE', 'Jezik');
+define('_US_LANGUAGE_DESC', 'Odaberite jezik za svoj korisnički račun.');
